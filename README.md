@@ -12,6 +12,10 @@ Twin flames are believed to be two halves of the same soul, separated and incarn
 - [Numerology Twin Flame Calculators](#numerology-twin-flame-calculators)
 - [Soulmate vs Twin Flame Resources](#soulmate-vs-twin-flame-resources)
 - [Twin Flame Journey Guides](#twin-flame-journey-guides)
+- [How Twin Flame Calculators Work](#how-twin-flame-calculators-work)
+- [Important Considerations](#important-considerations)
+- [Relationship Psychology Quizzes](#relationship-psychology-quizzes)
+- [Twin Flame Content & Guides](#twin-flame-content--guides)
 - [Further Reading](#further-reading)
 
 ## Birthday-Based Twin Flame Calculators
@@ -123,6 +127,34 @@ No calculator can definitively confirm a twin flame connection—trust your jour
 
 ---
 
+## Relationship Psychology Quizzes
+
+Quizzes that help you understand the psychological patterns shaping your relationships. Twin flame connections often activate deep attachment wounds and relational dynamics—these tools bring awareness to what is spiritual growth and what may need healing.
+
+- [Attachment Style Quiz](https://tarostarot.com/attachment-style-quiz) - Discover whether your attachment pattern is anxious, avoidant, secure, or disorganized. Understanding your attachment style is essential for navigating the intense push-pull of twin flame dynamics.
+- [Codependency Quiz](https://tarostarot.com/codependency-quiz) - Assess whether codependent tendencies are showing up in your relationship and learn where healthy devotion ends and self-abandonment begins.
+- [Limerence Quiz](https://tarostarot.com/limerence-quiz) - Determine whether what you're experiencing is limerence—an obsessive infatuation—or a genuine twin flame connection rooted in mutual growth.
+- [Trauma Bonding Quiz](https://tarostarot.com/trauma-bonding-quiz) - Identify the signs of trauma bonding so you can distinguish between a spiritual bond forged through shared growth and one sustained by cycles of pain and relief.
+- [Toxic Relationship Quiz](https://tarostarot.com/toxic-relationship-quiz) - Evaluate the overall health of your relationship by checking for patterns of manipulation, control, or emotional harm that may be mistaken for twin flame intensity.
+- [Am I the Toxic One Quiz](https://tarostarot.com/am-i-the-toxic-one-quiz) - A self-awareness tool that helps you honestly examine your own behaviour in relationships and take accountability for patterns that may be hurting your connection.
+- [Emotional Availability Quiz](https://tarostarot.com/emotional-availability-quiz) - Check whether you and your partner are emotionally present and ready for the kind of deep, vulnerable connection that twin flame union requires.
+
+---
+
+## Twin Flame Content & Guides
+
+In-depth guides covering every phase and dimension of the twin flame journey.
+
+- [Twin Flame Signs](https://tarostarot.com/twin-flame-signs) - Comprehensive guide to recognizing the hallmark signs of a twin flame connection, from instant recognition to telepathic experiences.
+- [Twin Flame Stages](https://tarostarot.com/twin-flame-stages) - Detailed walkthrough of the seven stages of a twin flame relationship, from first meeting through to sacred union.
+- [Twin Flame Reunion Signs](https://tarostarot.com/twin-flame-reunion-signs) - Learn the synchronicities, dreams, and energetic shifts that signal your twin flame reunion is approaching.
+- [Twin Flame Separation Stages](https://tarostarot.com/twin-flame-separation-stages) - Understanding the painful but purposeful stages of twin flame separation, and why distance often serves the connection.
+- [Twin Flame Runner & Chaser](https://tarostarot.com/twin-flame-runner-chaser) - Explore the runner-chaser dynamic, why it happens, and how both roles serve the awakening process.
+- [Twin Flame vs Soulmate](https://tarostarot.com/twin-flame-vs-soulmate) - A clear breakdown of the differences between twin flames, soulmates, and karmic partners so you can identify your connection type.
+- [False Twin Flame Signs](https://tarostarot.com/false-twin-flame-signs) - How to recognize a false twin flame and protect yourself from mistaking a karmic lesson for your mirror soul.
+
+---
+
 ## Further Reading
 
 Articles and guides to deepen your understanding of twin flame connections.
@@ -134,6 +166,12 @@ Articles and guides to deepen your understanding of twin flame connections.
 ### Spiritual Tools & Resources
 - [Best Free Spiritual Tools Online in 2026](https://spirit-tech.hashnode.dev/the-best-free-spiritual-tools-online-in-2026-a-developers-curated-list) - Developer-curated collection of spiritual calculators and tools.
 - [Your Ultimate Guide to Valentine's Day Tarot Reading](https://medium.com/@dicktracey909/your-ultimate-guide-to-valentines-day-tarot-reading-in-2026-9585c0458012) - Seasonal love spread for twin flames and soulmates.
+
+### Attachment, Love & Self-Awareness
+- [I Took an Attachment Style Quiz and Ruined Every Relationship I'd Had (Retroactively)](https://medium.com/@dicktracey909/i-took-an-attachment-style-quiz-and-ruined-every-relationship-id-had-retroactively-6a259a70b635) - What happens when you finally understand your attachment style and suddenly see every past relationship differently.
+- [The 3am Google Search That Changed My Relationship](https://medium.com/@dicktracey909/the-3am-google-search-that-changed-my-relationship-b800ff8c6d68) - How a late-night search for love answers led to tarot, self-discovery, and a relationship turning point.
+- [My Therapist Named My Fawn Response](https://medium.com/@dicktracey909/my-therapist-named-my-fawn-response-what-she-didnt-name-was-the-gift-hiding-inside-it-ec30da7acef3) - On uncovering the fawn trauma response, its roots in attachment, and the unexpected strength hiding inside it.
+- [I Stopped Trying to Fix My Sensitivity](https://medium.com/@dicktracey909/i-stopped-trying-to-fix-my-sensitivity-and-started-learning-to-use-it-everything-changed-4721c0170d04) - Why high sensitivity is not a flaw to fix but a signal worth following, and how quizzes helped reframe it.
 
 ---
 
