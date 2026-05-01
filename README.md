@@ -35,6 +35,7 @@ Multi-factor calculators analyzing various aspects of your connection.
 
 - [Soulmates Drawings Twin Flame Calculator](https://soulmatesdrawings.com/blogs/news/twin-flame-calculator) - Combines birth date analysis with zodiac compatibility. Explains the difference between twin flames, soulmates, and other spiritual connections.
 - [Birthday Calculus Twin Flame Calculator](https://birthdaycalculus.com/twin-flame-calculator/) - Comprehensive tool using numerological and astrological factors with insights into potential challenges and strengths.
+- [Twin Flame Connect](https://twinflameconnect.com) - Curated directory of twin flame calculators and compatibility tools with reviews and comparisons to help identify the right test for your connection type.
 - [All On Robots Twin Flame Calculator](https://allonrobots.com/twin-flame-calculator/) - Features both name compatibility (alphabetic values) and birth date analysis with animated feedback and stylish results.
 - [The Soulmatesketcher Calculator](https://thesoulmatesketcher.com/twin-flame/calculator) - Claims 98% accuracy using mystical predictions and divine timing analysis.
 
