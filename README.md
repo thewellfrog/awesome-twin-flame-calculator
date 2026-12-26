@@ -45,6 +45,7 @@ Tools using birth charts and planetary alignments.
 
 - [Twin Flame Collective Birth Chart Calculator](https://twinflamecollective.com/twin-flame-birth-chart-calculator/) - Personal channeled reports on your twin flame journey using astrological analysis.
 - [Taro's Tarot Synastry Chart](https://tarostarot.com/synastry-chart) - Relationship astrology compatibility tool examining planetary aspects between two charts.
+- [Girlstrology Synastry Chart Calculator](https://girlstrology.com/synastry-chart-calculator) - Free relationship-astrology synastry tool ranking the strongest aspects between two birth charts into chemistry, emotional safety, friction, and longevity scores. Works without a partner's birth time by omitting rising signs and house overlays rather than guessing them.
 
 ## Numerology Twin Flame Calculators
 
