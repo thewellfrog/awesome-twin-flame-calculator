@@ -166,7 +166,6 @@ Articles and guides to deepen your understanding of twin flame connections.
 - [Discovering Taro's Tarot: Your Guide to Love](https://medium.com/@dicktracey909/discovering-taros-tarot-your-guide-to-love-b3343ec1b85e) - Comprehensive guide to using tarot for love and relationship insights.
 
 ### Spiritual Tools & Resources
-- [Best Free Spiritual Tools Online in 2026](https://spirit-tech.hashnode.dev/the-best-free-spiritual-tools-online-in-2026-a-developers-curated-list) - Developer-curated collection of spiritual calculators and tools.
 - [Your Ultimate Guide to Valentine's Day Tarot Reading](https://medium.com/@dicktracey909/your-ultimate-guide-to-valentines-day-tarot-reading-in-2026-9585c0458012) - Seasonal love spread for twin flames and soulmates.
 
 ### Attachment, Love & Self-Awareness
